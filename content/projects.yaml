@@ -59,3 +59,24 @@
       en: The name Arthur Braga Mansur in pixel letters on a green handheld game screen
       pt: O nome Arthur Braga Mansur em letras de pixel na tela verde de um console portátil
   tags: [Python, HTML, CSS]
+
+- title: Moving Day
+  url: https://yuuki-mn.itch.io/moving-day
+  source: itch.io
+  description:
+    en: A short arcade game about getting a client's boxes out as fast as possible without breaking the vases. Made with West and Aethewn for The Tavern Game Jam, and playable in the browser.
+    pt: Um jogo arcade curto em que você leva as caixas de um cliente o mais rápido possível, sem quebrar os vasos. Feito com West e Aethewn para a The Tavern Game Jam, dá para jogar no navegador.
+  image:
+    file: moving-day.png
+    alt:
+      en: The Moving Day title screen, with pixel art cardboard boxes and a note explaining the job
+      pt: A tela inicial de Moving Day, com caixas de papelão em pixel art e um bilhete explicando o trabalho
+  tags: [Unity, Game jam]
+
+- title: Single Hand Gaming Keyboard
+  url: https://www.printables.com/model/327456-open-source-single-hand-gaming-keyboard
+  source: Printables
+  description:
+    en: An open-source, 3D-printable keyboard for gaming with one hand.
+    pt: Um teclado de código aberto, feito em impressão 3D, para jogar com uma mão só.
+  tags: [3D printing, Open source]
