@@ -12,7 +12,7 @@ Everything on the page comes from three files in [`content/`](content):
 | [`projects.yaml`](content/projects.yaml) | The project cards |
 | [`site.yaml`](content/site.yaml) | Name, bio and accent colour |
 
-Edit them here on GitHub or on your computer. Items appear in file order, so move an entry to reorder it and delete it to remove it. Pushing to `main` publishes the change.
+Edit them here on GitHub or on your computer. Items appear in file order, so move an entry to reorder it and delete it to remove it. On wide screens the first link is the big one. Pushing to `main` publishes the change.
 
 **Add a link** in `links.yaml`:
 

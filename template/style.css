@@ -184,7 +184,8 @@ h3 a:focus-visible::after { border-radius: .5rem; outline: 4px solid var(--shell
   .stripes { padding: 1.1rem 0; font-size: .7rem; }
   .screen { padding: 2.5rem 2.25rem 2.75rem; }
   .links, .projects { grid-template-columns: 1fr 1fr; }
-  .links li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  /* The first link is the big one; a last link left alone on its row fills it too. */
+  .links li:first-child, .links li:last-child:nth-child(even) { grid-column: 1 / -1; }
 }
 
 /* On load, the name drops into place in steps, like a start-up screen. */

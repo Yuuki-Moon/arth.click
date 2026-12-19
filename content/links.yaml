@@ -1,14 +1,14 @@
-# Links appear on the page in this order.
+# Links appear on the page in this order. The first one is the big one.
 # To add one, copy an entry and change it. If the label is different in
 # Portuguese, write it like the Email entry; otherwise one label is enough.
+
+- label: GitHub
+  url: https://github.com/Yuuki-Moon
 
 - label:
     en: Email
     pt: E-mail
   url: mailto:contact@arth.click
-
-- label: GitHub
-  url: https://github.com/Yuuki-Moon
 
 - label: itch.io
   url: https://yuuki-mn.itch.io/
@@ -17,4 +17,4 @@
   url: https://www.printables.com/@YuukiMoon_453835
 
 - label: LinkedIn
-  url: https://www.linkedin.com/in/arthur-mansur-1b98532a5/
+  url: https://www.linkedin.com/in/arthut-mansur-1b98532a5
