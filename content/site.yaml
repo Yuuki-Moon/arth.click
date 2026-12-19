@@ -1,0 +1,8 @@
+# Your name, bio and colour. Text with "en" and "pt" needs both.
+url: https://arth.click
+name: Arthur Braga Mansur
+bio:
+  en: Self-taught, hands-on developer and maker.
+  pt: Desenvolvedor e maker autodidata, com a mão na massa.
+# The colour of the stripe above the screen and the active language button. Keep the quotes.
+accent: "#9a2257"

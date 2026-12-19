@@ -1,0 +1,82 @@
+{%- set address = site.url ~ "/" ~ ui.path -%}
+{%- set title = site.name ~ " – " ~ ui.subtitle -%}
+<!doctype html>
+<html lang="{{ ui.code }}" data-language="{{ lang }}" style="--accent: {{ site.accent }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>{% include "language.js" %}</script>
+<title>{{ title }}</title>
+<meta name="description" content="{{ t(site.bio) }}">
+<link rel="canonical" href="{{ address }}">
+{% for other in languages.values() %}
+<link rel="alternate" hreflang="{{ other.code }}" href="{{ site.url }}/{{ other.path }}">
+{% endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ address }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ t(site.bio) }}">
+<meta property="og:locale" content="{{ ui.code | replace('-', '_') }}">
+<meta property="og:image" content="{{ site.url }}/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="{{ ui.root }}icon.svg">
+<style>
+@font-face { font-family: "Pixel Title"; src: url("{{ ui.root }}fonts/press-start-2p.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Pixel Text"; src: url("{{ ui.root }}fonts/vt323.woff2") format("woff2"); font-display: swap; }
+{% include "style.css" %}</style>
+</head>
+<body>
+<div class="top">
+  <nav class="languages" aria-label="{{ ui.language }}">
+    {% if lang == "en" -%}
+    <span aria-current="true">EN</span>
+    <a href="pt/" hreflang="pt-BR" lang="pt-BR" aria-label="Português" data-language="pt">PT</a>
+    {%- else -%}
+    <a href="../#en" hreflang="en" lang="en" aria-label="English" data-language="en">EN</a>
+    <span aria-current="true">PT</span>
+    {%- endif %}
+  </nav>
+</div>
+<main>
+<div class="bezel">
+<p class="stripes" aria-hidden="true"><span>{{ site.url | replace("https://", "") | replace("http://", "") }}</span></p>
+<div class="screen">
+<header>
+  <h1>{{ site.name }}</h1>
+  <p class="bio">{{ t(site.bio) }}</p>
+</header>
+  <ul class="links" aria-label="Links">
+    {% for link in links -%}
+    <li><a href="{{ link.url }}">{{ t(link.label) }}</a></li>
+    {% endfor %}
+  </ul>
+</div>
+</div>
+  {% if projects -%}
+  <h2>{{ ui.projects }}</h2>
+  <ul class="projects">
+    {% for project in projects -%}
+    <li class="project">
+      {% if project.image -%}
+      <img class="cover" src="{{ ui.root }}images/{{ project.image.file | urlencode }}" alt="{{ t(project.image.alt) }}">
+      {%- else -%}
+      <div class="cover placeholder" aria-hidden="true">{{ project.title[0] | upper }}</div>
+      {%- endif %}
+      <div class="details">
+        <h3><a href="{{ project.url }}">{{ project.title }}</a></h3>
+        <p class="meta"><span class="source">{{ project.source }}</span>
+          {%- if project.status %} <span class="status">{{ t(project.status) }}</span>{% endif %}</p>
+        <p>{{ t(project.description) }}</p>
+        {% if project.tags -%}
+        <ul class="tags" aria-label="Tags">{% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+        {%- endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+  {%- endif %}
+</main>
+</body>
+</html>

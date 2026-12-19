@@ -1,0 +1,61 @@
+# Projects appear on the page in this order.
+#
+# Required: title, url, source (the site's name, any site works), description.
+# Optional:
+#   image   a file in content/images, plus a description (alt) for people
+#           who can't see it
+#   tags    a list, such as [Python, Linux]
+#   status  a short label in both languages, such as "In development"
+
+- title: monlet
+  url: https://github.com/Yuuki-Moon/monlet
+  source: GitHub
+  description:
+    en: Aims to turn an old phone or tablet into a wireless second monitor for KDE Plasma, using only its web browser.
+    pt: Um projeto para transformar um celular ou tablet antigo em um segundo monitor sem fio para o KDE Plasma, usando só o navegador.
+  image:
+    file: monlet.jpg
+    alt:
+      en: "The monlet logo: a terminal window with the text 'A second monitor in your browser'"
+      pt: "Logo do monlet: uma janela de terminal com o texto em inglês 'A second monitor in your browser'"
+  tags: [Python, TypeScript, Linux]
+  status:
+    en: In development
+    pt: Em desenvolvimento
+
+- title: l4tnx-ram-autoclock
+  url: https://github.com/Yuuki-Moon/l4tnx-ram-autoclock
+  source: GitHub
+  description:
+    en: Finds the fastest stable RAM speed for a Nintendo Switch running Linux, testing each step on its own and then cleaning up after itself.
+    pt: Encontra a maior velocidade estável de RAM para um Nintendo Switch com Linux, testando cada etapa sozinho e limpando tudo no final.
+  tags: [Python, Shell, Linux]
+
+- title: gbtilekit
+  url: https://github.com/Yuuki-Moon/gbtilekit
+  source: GitHub
+  description:
+    en: A desktop editor for drawing and organizing original Game Boy tiles. The editor works, but the planned export to C was never built.
+    pt: Um editor para desenhar e organizar tiles do Game Boy original. O editor funciona, mas a exportação para C que estava planejada não foi feita.
+  image:
+    file: gbtilekit.png
+    alt:
+      en: The tile editor, with a heart tile open in the 8×8 painting grid
+      pt: O editor de tiles, com um coração aberto na grade de pintura 8×8
+  tags: [Python, Game Boy]
+  status:
+    en: Prototype
+    pt: Protótipo
+
+- title: arth.click
+  url: https://github.com/Yuuki-Moon/arth.click
+  source: GitHub
+  description:
+    en: This website. A small Python script builds it in two languages from a few text files, and it publishes itself on every change.
+    pt: Este site. Um pequeno script em Python o gera em dois idiomas a partir de alguns arquivos de texto, e ele se publica a cada mudança.
+  image:
+    file: arth-click.png
+    alt:
+      en: The name Arthur Braga Mansur in pixel letters on a green handheld game screen
+      pt: O nome Arthur Braga Mansur em letras de pixel na tela verde de um console portátil
+  tags: [Python, HTML, CSS]

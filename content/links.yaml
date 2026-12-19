@@ -1,0 +1,17 @@
+# Links appear on the page in this order.
+# To add one, copy an entry and change it. If the label is different in
+# Portuguese, write it like the Email entry; otherwise one label is enough.
+
+- label:
+    en: Email
+    pt: E-mail
+  url: mailto:contact@arth.click
+
+- label: GitHub
+  url: https://github.com/Yuuki-Moon
+
+- label: itch.io
+  url: https://yuuki-mn.itch.io/
+
+- label: Printables
+  url: https://www.printables.com/@YuukiMoon_453835
