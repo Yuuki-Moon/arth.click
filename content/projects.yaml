@@ -79,4 +79,9 @@
   description:
     en: An open-source, 3D-printable keyboard for gaming with one hand.
     pt: Um teclado de código aberto, feito em impressão 3D, para jogar com uma mão só.
+  image:
+    file: single-hand-keyboard.jpg
+    alt:
+      en: A small black 3D-printed keyboard with blue WASD keys and two blue thumb keys
+      pt: Um pequeno teclado preto impresso em 3D, com as teclas WASD e duas teclas de polegar em azul
   tags: [3D printing, Open source]
